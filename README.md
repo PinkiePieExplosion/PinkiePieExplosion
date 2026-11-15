@@ -22,6 +22,9 @@ THANK YOU [pt-everypony](https://github.com/pt-everypony)
 <p align="center">
 <img width="945" height="60" alt="image" src="https://github.com/user-attachments/assets/30e09d47-db98-4818-97b2-1ab5911945d8" />
 
+<p align="center">
+<img width="282" height="42" alt="Screenshot 2026-11-15 12 34 22 PM" src="https://github.com/user-attachments/assets/fd0c8227-2a2d-45a8-bff6-081af3166646" /> <img width="213" height="39" alt="Screenshot 2026-11-15 12 34 16 PM" src="https://github.com/user-attachments/assets/f7b5c65a-192f-4035-bc0b-724da9e0b070" />
+
 <div align="center">
   
 ![](https://komarev.com/ghpvc/?username=PinkiePieExplosion-CO&label=Viewers!&color=ff7070) <img width="40" alt="1396938799405338754" src="https://github.com/user-attachments/assets/82d92c63-87d3-41d0-b294-a9ab11ff853e" /> <img alt="GitHub followers" src="https://img.shields.io/github/followers/PinkiePieExplosion?style=flat&label=Fez-Lover's!&color=ffee70">
