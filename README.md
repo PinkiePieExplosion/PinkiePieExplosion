@@ -99,8 +99,7 @@ I'm interested in criminals, psychology, murderers/murders & anything dealing wi
 
 DNI: Homophobes, racists, basic DNI rlly!
 
-IWC: I don't really have one at the moment! (I got over my other IWC)
-
+IWC: unsure atm!
 </details>
 
 <details>
